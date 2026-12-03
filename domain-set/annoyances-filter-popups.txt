@@ -91,7 +91,6 @@
 .sendpush.net
 .qushad.com
 .quickalert.org
-.ziwelatum.com
 .pushly.net
 .pushmoose.com
 .pushouse.com

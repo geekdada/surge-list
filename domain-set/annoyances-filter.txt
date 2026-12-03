@@ -282,7 +282,6 @@
 .sendpush.net
 .qushad.com
 .quickalert.org
-.ziwelatum.com
 .pushly.net
 .pushmoose.com
 .pushouse.com
@@ -846,6 +845,7 @@
 .uhchat.net
 .wat.atms.at
 .widget.feedot-lawyer.ru
+.aibot.gov.gr
 .fibot-widget.fibabanka.com.tr
 .livechat.oyunfor.com
 .chatbot.akbank.com

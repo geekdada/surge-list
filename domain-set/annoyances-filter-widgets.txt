@@ -215,6 +215,7 @@
 .uhchat.net
 .wat.atms.at
 .widget.feedot-lawyer.ru
+.aibot.gov.gr
 .fibot-widget.fibabanka.com.tr
 .livechat.oyunfor.com
 .chatbot.akbank.com
