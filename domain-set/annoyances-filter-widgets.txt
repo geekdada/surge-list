@@ -167,6 +167,8 @@
 .gacraft.jp
 .api.popin.cc
 .comm100.com
+.sidetalk.ai
+.loader.paistry.tech
 .cdn.aichat24.ru
 .web.moveo.ai
 .chat.loopsai.com
