@@ -4,6 +4,8 @@
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.stats.crustat.com
+.events.easyterra.com
 .dm.slim01.jp
 .t.fullres.net
 .stats.bingr.one
@@ -117122,6 +117124,7 @@
 .tagman.britishairways.com
 .ct.pinterest.com
 .incoming.telemetry.mozilla.org
+.prod.events.mwm-publishing-platform.mwmwebapis.com
 .umami.reelix.ac
 .analytics.cinecat.eu
 .leo-common.hepsiburada.com
@@ -125114,6 +125117,7 @@
 .dragonbats.com
 .dragontamer.net
 .drainpaste.com
+.dramajib.com
 .dramaticdirection.com
 .dreamsdome.com
 .driedwheat.com
@@ -125222,6 +125226,7 @@
 .exhibitsneeze.com
 .exitblocked.com
 .expansioneggnog.com
+.expertfang.com
 .exportdialog.com
 .extracover.net
 .extractobservation.com
@@ -126114,6 +126119,7 @@
 .panickypancake.com
 .panoramicplane.com
 .papamug.com
+.paperjig.com
 .parallelbulb.com
 .parchedsofa.com
 .parentpicture.com
@@ -126152,10 +126158,12 @@
 .pigmentpaper.com
 .pinchsquirrel.com
 .pincourse.com
+.pingiris.com
 .pingprove.com
 .pingsurvey.com
 .pinsearcher.com
 .pipadvance.com
+.pipeopal.com
 .pipsgain.com
 .piquantgrove.com
 .piquantmeadow.com
@@ -126179,7 +126187,9 @@
 .playerscache.com
 .playfulriver.com
 .playwarren.com
+.plazabots.com
 .pleasantpump.com
+.plotbest.com
 .plotparent.com
 .plotrabbit.com
 .pluckypocket.com
