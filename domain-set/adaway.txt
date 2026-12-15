@@ -824,7 +824,6 @@
 .ads.blogherads.com
 .personalization.bloomberg.com
 .tracking.bloomberg.com
-.cdn.bluebillywig.com
 .stats.bluebillywig.com
 .vms.bluebillywig.com
 .bluecava.com
@@ -3918,7 +3917,6 @@
 .mobileapi.usebutton.com
 .cdn.usefathom.com
 .geocode.usefomo.com
-.www.usefomo.com
 .segment.api.useinsider.com
 .api.userleap.com
 .cdn4.userzoom.com
