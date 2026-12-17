@@ -4,6 +4,7 @@
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.agilesrv.com
 .service.wemass.com
 .adultbox.hu
 .ai-dog-coloring-pages.com
@@ -117514,6 +117515,7 @@
 .tagman.britishairways.com
 .ct.pinterest.com
 .incoming.telemetry.mozilla.org
+.realtime-signalr.roblox.com
 .analytics.funsites.app
 .nelo2-col.navercorp.com
 .analytics.morphe-patches.software
@@ -127372,6 +127374,9 @@
 .int.vaicore.xyz
 .int.vlancaa.fun
 .tok.vaicore.xyz
+.log.elementagames.com
+.dp-collect.elementagames.com
+.evt.red-conversion.com
 .classify-app-in.allawnos.com
 .logging.zozo.com
 .model-api.learnings.ai
@@ -129764,6 +129769,7 @@
 .limepeal.com
 .limitowl.com
 .limotrolley.com
+.linkmil.com
 .linksoutside.com
 .linkstable.com
 .littlegeese.com
@@ -129910,6 +129916,7 @@
 .mimosamajor.com
 .mincharge.com
 .mindfulgem.com
+.minedcoins.com
 .mineinvoice.com
 .minibilling.com
 .minorcattle.com
@@ -129951,6 +129958,7 @@
 .muddledaftermath.com
 .muddledmemory.com
 .muddlingthroughcode.com
+.muleoutlaw.com
 .mundanenail.com
 .mushroomgods.com
 .mushywaste.com
