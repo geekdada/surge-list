@@ -65,6 +65,7 @@
 .smetrics.telegraph.co.uk
 .https-filtering-check.adtidy.org
 .sdk.chirpyweb.com
+.nf.cybar.xyz
 .app.notirabbit.com
 .push.brownbrothers.io
 .push.testabcd.top
