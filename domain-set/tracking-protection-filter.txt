@@ -4,9 +4,9 @@
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.tracker-ec-force.com
 .g4blin.ru
 .rmetrics.ru
-.centinelanalytica.com
 .tryvisitor.com
 .rtbtrackie.com
 .agilesrv.com
@@ -62,7 +62,6 @@
 .nmgassets.com
 .bids.ws
 .pv-track.venatus.com
-.cdn.diginetica.net
 .adcanvas.com
 .ingest.statdive.com
 .clerk-telemetry.com
@@ -117520,6 +117519,12 @@
 .tagman.britishairways.com
 .ct.pinterest.com
 .incoming.telemetry.mozilla.org
+.matomo.5element.by
+.snap.licdn.com
+.px.srvcs.tumblr.com
+.ter-jrnl-na.vidaahub.com
+.tracking-vss.vidaahub.com
+.sqm.telemetry.microsoft.com
 .tivan.video.yahoo.com
 .realtime-signalr.roblox.com
 .analytics.funsites.app
@@ -128536,9 +128541,12 @@
 .attractionbanana.com
 .attractivecap.com
 .audioarctic.com
+.autoanew.com
 .autoappearancetraining.com
+.autoeffort.com
 .automaticside.com
 .automaticturkey.com
+.autoowns.com
 .availablerest.com
 .avalonalbum.com
 .averageactivity.com
@@ -128894,6 +128902,7 @@
 .codingunlocked.com
 .coffeefire.net
 .coffeesidehustle.com
+.cohesivemind.com
 .coldbalance.com
 .coldcallpro.com
 .coldcrucible.com
@@ -128916,6 +128925,7 @@
 .comfortablecheese.com
 .commitlogs.com
 .commswap.com
+.commzen.com
 .comparereaction.com
 .compilework.com
 .condemnedcomb.com
@@ -129125,6 +129135,7 @@
 .dodgebugs.com
 .doeeyeddear.com
 .dogcollarfavourbluff.com
+.doghunter.net
 .dollarbouquet.com
 .dollardelta.com
 .dollarpuzzle.com
@@ -129351,6 +129362,7 @@
 .fivesidedsquare.com
 .fixedfold.com
 .fjordsand.com
+.flagsflyforever.com
 .flakyfeast.com
 .flameuncle.com
 .flashtexting.com
