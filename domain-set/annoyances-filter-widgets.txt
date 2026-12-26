@@ -167,6 +167,7 @@
 .gacraft.jp
 .api.popin.cc
 .comm100.com
+.webchat.conv.rs
 .sidetalk.ai
 .loader.paistry.tech
 .cdn.aichat24.ru
