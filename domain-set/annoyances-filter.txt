@@ -1,3 +1,4 @@
+.consent.truecookieconsent.com
 .privacy.fcbcookies.cat
 .cookiethough.dev
 .static-cmp22.ciaopeople.it
@@ -135,7 +136,6 @@
 .clickio.mgr.consensu.org
 .cdn.consentmanager.mgr.consensu.org
 .quantcast.mgr.consensu.org
-.consent.truecookieconsent.com
 .cmp-sp.madsack.de
 .ccm.netzfokus.de
 .privacy.edreams.com.tr
